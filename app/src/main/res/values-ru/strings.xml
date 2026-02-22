@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Галерея искусства</string>
+
+    <string name="previous">Предыдущий</string>
+    <string name="next">Следующий</string>
+
+    <string name="image_description">Изображение произведения искусства</string>
+
+
+    <string name="art1_title">Подсолнухи</string>
+    <string name="art1_author">Винсент ван Гог</string>
+    <string name="art1_year">1888</string>
+
+    <string name="art2_title">Красные рыбки</string>
+    <string name="art2_author">Анри Матисс</string>
+    <string name="art2_year">1912</string>
+
+    <string name="art3_title">Мадонна с младенцем</string>
+    <string name="art3_author">Леонардо да Винчи</string>
+    <string name="art3_year">1490-1491</string>
+
+    <string name="art4_title">Дама с горностаем</string>
+    <string name="art4_author">Леонардо да Винчи</string>
+    <string name="art4_year">1489–1490</string>
+
+    <string name="art5_title">Девушка с жемчужной серёжкой</string>
+    <string name="art5_author">Ян Вермеер</string>
+    <string name="art5_year">1665</string>
+</resources>

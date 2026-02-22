@@ -1,3 +1,29 @@
 <resources>
-    <string name="app_name">Lab2</string>
+    <string name="app_name">Art Gallery</string>
+
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <string name="image_description">Artwork image</string>
+
+
+    <string name="art1_title">Sunflowers</string>
+    <string name="art1_author">Vincent van Gogh</string>
+    <string name="art1_year">1888</string>
+
+    <string name="art2_title">The Red Fish</string>
+    <string name="art2_author">Henri Matisse</string>
+    <string name="art2_year">1912</string>
+
+    <string name="art3_title">Madonna and Child</string>
+    <string name="art3_author">Leonardo da Vinci</string>
+    <string name="art3_year">1490-1491</string>
+
+    <string name="art4_title">Lady with an Ermine</string>
+    <string name="art4_author">Leonardo da Vinci</string>
+    <string name="art4_year">1489–1490</string>
+
+    <string name="art5_title">Girl with a Pearl Earring</string>
+    <string name="art5_author">Johannes Vermeer</string>
+    <string name="art5_year">1665</string>
 </resources>
